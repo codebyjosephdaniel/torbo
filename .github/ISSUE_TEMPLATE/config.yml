@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: User guides
+    url: https://torbo.org/guides/
+    about: Every screen and setting, with solutions for common problems.
+  - name: E-mail
+    url: mailto:support@torbo.org
+    about: For security reports and anything that should not be public.

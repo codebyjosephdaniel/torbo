@@ -1,0 +1,42 @@
+name: Bug report
+description: Something does not work as described.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Please search the [existing issues](https://github.com/codebyjosephdaniel/torbo/issues) and the [troubleshooting guide](https://torbo.org/guides/troubleshooting) first.
+        Do not post links to torrents or names of protected works.
+  - type: input
+    id: version
+    attributes:
+      label: Version of Torbo
+      description: Settings → About
+      placeholder: 1.0.6
+    validations: { required: true }
+  - type: input
+    id: device
+    attributes:
+      label: Phone and Android version
+      placeholder: Pixel 9, Android 16
+    validations: { required: true }
+  - type: textarea
+    id: what
+    attributes:
+      label: What happens
+      description: What did you see, and what did you expect instead?
+    validations: { required: true }
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1.
+        2.
+        3.
+    validations: { required: true }
+  - type: textarea
+    id: more
+    attributes:
+      label: Additional information
+      description: Screenshots, or the result of "Find out why" for slow downloads.
