@@ -2,6 +2,17 @@
 
 All notable changes to Torbo are listed here. The last digit of a version is its Android version code.
 
+## [1.0.7] - 2026-12-26
+
+### Library and search
+
+- Web search inside the app. The torrents on an open page are shown as one list with size and seeds
+- A site can be added to the search from its own page
+- Support for sites that list names only: the torrent is read from the page behind the name
+- Sites that turn apps away open with the search words filled in
+- A web address can be typed into the search box or shared to Torbo
+- Pop-up windows are blocked, and cookies are deleted when a page is closed
+
 ## [1.0.6] - 2026-12-26
 
 First public release.
@@ -49,4 +60,5 @@ First public release.
 
 - Updates are downloaded inside the app, compared with their published checksum, and installed after Android has asked for confirmation
 
+[1.0.7]: https://github.com/codebyjosephdaniel/torbo/releases/tag/v1.0.7
 [1.0.6]: https://github.com/codebyjosephdaniel/torbo/releases/tag/v1.0.6

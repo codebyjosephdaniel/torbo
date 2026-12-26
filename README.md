@@ -49,6 +49,7 @@ This repository provides the release builds with their checksums, the changelog 
 
 - Films, series, music, books and pictures in one library, with a reader for EPUB, PDF, CBZ and text
 - Search across the Internet Archive, Academic Torrents, Kiwix, FOSS Torrents and LinuxTracker, and in search pages added by the user
+- Web pages open inside the app, with the torrents on them as one list
 
 #### Local sharing
 
