@@ -2,6 +2,13 @@
 
 All notable changes to Torbo are listed here. The last digit of a version is its Android version code.
 
+## [1.0.8] - 2026-12-26
+
+### Library and search
+
+- The open films in Discover are part of the app and no longer depend on a website
+- Pictures that could not be loaded are requested again
+
 ## [1.0.7] - 2026-12-26
 
 ### Library and search
@@ -60,5 +67,6 @@ First public release.
 
 - Updates are downloaded inside the app, compared with their published checksum, and installed after Android has asked for confirmation
 
+[1.0.8]: https://github.com/codebyjosephdaniel/torbo/releases/tag/v1.0.8
 [1.0.7]: https://github.com/codebyjosephdaniel/torbo/releases/tag/v1.0.7
 [1.0.6]: https://github.com/codebyjosephdaniel/torbo/releases/tag/v1.0.6

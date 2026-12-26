@@ -12,6 +12,7 @@ Torbo contains the following components. Their licences require these notices, w
 | Kotlin, coroutines and serialization | JetBrains and contributors | Apache License 2.0 |
 | Guava | Google | Apache License 2.0 |
 | Manrope | The Manrope Project Authors | SIL Open Font License 1.1 |
+| Big Buck Bunny, Sintel, Tears of Steel, Cosmos Laundromat | Blender Foundation | Creative Commons Attribution |
 
 ## libtorrent
 
@@ -253,6 +254,20 @@ INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
 DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
 FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
 OTHER DEALINGS IN THE FONT SOFTWARE.
+```
+
+## Big Buck Bunny, Sintel, Tears of Steel, Cosmos Laundromat
+
+```text
+These short films and their pictures were made by the Blender Foundation and released for everyone. The pictures shown in Torbo are taken from the films and were made smaller.
+
+Big Buck Bunny: (c) 2008 Blender Foundation, www.bigbuckbunny.org
+Sintel: (c) 2010 Blender Foundation, www.sintel.org
+Tears of Steel: (c) 2012 Blender Foundation, mango.blender.org
+Creative Commons Attribution 3.0: https://creativecommons.org/licenses/by/3.0/
+
+Cosmos Laundromat: (c) 2015 Blender Foundation, gooseberry.blender.org
+Creative Commons Attribution 4.0: https://creativecommons.org/licenses/by/4.0/
 ```
 
 ## Apache License 2.0
